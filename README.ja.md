@@ -224,6 +224,7 @@ OpenStreetMap データ向けのオープンソース経路探索エンジン �
 - https://www.geospatial.jp/ckan/dataset — G空間情報センター データセット検索
 - https://data.e-gov.go.jp/info/ja — e-Govデータポータル（旧 DATA GO JP / data.go.jp、デジタル庁）
 - https://www.mlit.go.jp/plateau/ — Project PLATEAU（3D都市モデル）
+- https://github.com/carrabre/japan-tea-regions-geo-data ![](https://shvyac.github.io/b/carrabre/japan-tea-regions-geo-data.svg) — 日本の主要茶産地19都府県の地理空間データセット（RFC 7946 GeoJSON・CSV・JSON・新茶収穫カレンダー、農林水産省「作物統計」PDL 1.0準拠、CC BY 4.0）
 
 ## オープンデータと画像
 
