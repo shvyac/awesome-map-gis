@@ -228,6 +228,7 @@ OpenStreetMap データ向けのオープンソース経路探索エンジン �
 
 ## オープンデータと画像
 
+- https://koreaves.com/gis/ — KoreAves：関連する情報源の記録と地域別地図を備えた、韓国の野鳥の出現情報を調べられる無料の探索ツール（英語／韓国語。観察によるサンプリングの制限があります）
 - https://overturemaps.org/ — Overture Maps Foundation：GeoParquet で配布される全球のオープン地図データ（建物、施設（places）、交通など）
 - https://docs.overturemaps.org/ — Overture のスキーマ、リリースノート、アクセスガイド
 - https://www.naturalearthdata.com/ — Natural Earth：パブリックドメインの人文・自然データ
